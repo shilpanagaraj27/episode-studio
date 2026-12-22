@@ -1,0 +1,11 @@
+{
+  "shot_id": "sh_03",
+  "stage": "image_validator",
+  "model": "anthropic/claude (multimodal)",
+  "verdict": "fail",
+  "reasons": [
+    "Only one moon is visible behind the window. The brief calls for a two-moon flicker on this shot.",
+    "Priya is holding a canvas tote; the shot list says a paper grocery bag."
+  ],
+  "repair_prompt": "Two pale moons visible through the large window, one slightly brighter than the other. Priya holds a brown paper grocery bag, not a canvas tote. Keep everything else unchanged."
+}

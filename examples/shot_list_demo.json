@@ -1,0 +1,30 @@
+{
+  "episode_id": "ep_demo_001",
+  "title": "The Wrong Door",
+  "shots": [
+    {
+      "shot_id": "sh_01",
+      "description": "Aman, exhausted, taps open a chrome apartment door in a softly glowing futuristic hallway and shuffles inside.",
+      "image_prompt": "Tired young man in a rumpled long coat standing before a sleek chrome apartment door in a curved corridor, warm rim light on his face, shallow depth of field, photorealistic, 35mm lens look.",
+      "video_prompt": "Slow dolly-in from behind Aman as he raises a hand to tap the door panel; door slides open with a soft hiss revealing warm interior light; he shuffles forward into frame.",
+      "duration_s": 3,
+      "aspect": "16:9"
+    },
+    {
+      "shot_id": "sh_02",
+      "description": "Aman flops face-down onto a stranger's couch; outside the window, aerial vehicles drift across a glittering skyline.",
+      "image_prompt": "Cinematic sci-fi medium shot of a young man face-down on a pale modern couch, floor-to-ceiling windows showing a night skyline of drifting aerial vehicles, warm interior lamps, photorealistic.",
+      "video_prompt": "Static wide shot as Aman flops onto the couch; subtle parallax on the skyline outside; his hand reaches lazily for a steaming mug on the low table.",
+      "duration_s": 3,
+      "aspect": "16:9"
+    },
+    {
+      "shot_id": "sh_03",
+      "description": "Priya enters with groceries and freezes; behind them the window flickers and a second moon appears briefly beside the first.",
+      "image_prompt": "Cinematic sci-fi two-shot: composed woman in a sharp blazer with a paper grocery bag in an open doorway; startled man upright on the couch holding a mug; large window faintly showing two pale moons.",
+      "video_prompt": "Door hisses open, Priya steps in and stops; quick rack focus from her calm face to Aman's wide-eyed reaction; the window flickers and a second moon briefly appears before smash cut to black.",
+      "duration_s": 4,
+      "aspect": "16:9"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# Secrets & environment
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*_credentials.json
+*_credentials.yaml
+credentials.json
+service-account*.json
+google-credentials*.json
+secrets.yaml
+secrets.json
+config.local.*
+
+# AWS / cloud
+.aws/
+aws_config
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs & cache
+*.log
+logs/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Outputs / media (project-specific — adjust per repo)
+outputs/
+runs/
+tmp/
+temp/
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+
+# Model weights
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+*.gguf
+*.onnx
+
+# OS
+Thumbs.db
+
+# Keep the small example output assets (keyframes + videos) for the demo
+!examples/output/**/*.mp4
+!examples/output/**/*.png

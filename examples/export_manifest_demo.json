@@ -1,0 +1,14 @@
+{
+  "episode_id": "ep_demo_001",
+  "title": "The Wrong Door",
+  "exported_at": "2026-12-22T00:00:00Z",
+  "assets": {
+    "keyframes": ["sh_01.png", "sh_02.png", "sh_03.png"],
+    "videos":    ["sh_01.mp4", "sh_02.mp4", "sh_03.mp4"]
+  },
+  "run_history": {
+    "sh_01": {"attempts": 1, "final_verdict": "pass"},
+    "sh_02": {"attempts": 1, "final_verdict": "pass"},
+    "sh_03": {"attempts": 2, "final_verdict": "pass"}
+  }
+}

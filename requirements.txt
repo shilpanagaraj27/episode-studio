@@ -1,0 +1,9 @@
+streamlit>=1.30
+anthropic>=0.25
+replicate>=1.0
+requests>=2.31
+pydantic>=2.5
+pydantic-settings>=2.1
+python-dotenv>=1.0
+loguru>=0.7
+# ffprobe/ffmpeg via system PATH (not pip)
